@@ -16,7 +16,7 @@ const Hero: React.FC = () => {
           Full-Stack Software Engineer
         </p>
         <p className="text-lg md:text-xl text-text-secondary mb-8 dark:text-[#8B949E]">
-          I build scalable and elegant web & mobile applications, turning complex problems into beautiful, intuitive digital solutions.
+          I build scalable and elegant web & mobile applications.
         </p>
         <a
           href="#projects"
