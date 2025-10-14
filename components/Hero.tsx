@@ -5,7 +5,7 @@ const Hero: React.FC = () => {
     <section id="home" className="min-h-screen flex items-center justify-center text-center animate-fade-in-up mb-20">
       <div className="max-w-3xl">
         <img
-          src="../assets/hero-pic.png"
+          src="https://private-user-images.githubusercontent.com/101931866/501054392-e67c37e8-b8aa-4bb0-943a-1dffadf09c25.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjA0NjAyODEsIm5iZiI6MTc2MDQ1OTk4MSwicGF0aCI6Ii8xMDE5MzE4NjYvNTAxMDU0MzkyLWU2N2MzN2U4LWI4YWEtNGJiMC05NDNhLTFkZmZhZGYwOWMyNS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUxMDE0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MTAxNFQxNjM5NDFaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03YWNkMDg5YmE0MzNkYzEzZjZmYTM4NjFkOTAxMmYwYTkxZThhOTBhYmYwZDk0ODE1Yjg5OGQzMjEyMzFjMTM3JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.oXLMVx1LnWbPNTR8IoONS9D11vV4BH0RhNjrma7-Fc8"
           alt="Noratika Chung Che Wei avatar"
           className="mx-auto mb-8 object-cover"
         />

@@ -19,7 +19,7 @@ const About: React.FC = () => {
     <section id="about" className="py-20 animate-fade-in-up" style={{ animationDelay: '200ms', opacity: 0 }}>
       <div className="grid grid-cols-1 md:grid-cols-6 gap-12 items-start ">
         <div className="md:col-span-2">
-            <img src="../assets/pic.png" alt="Noratika Chung" className="rounded-lg w-full shadow-lg" />
+            <img src="https://private-user-images.githubusercontent.com/101931866/501056206-b4bd9648-6af2-4e06-a322-8303e9bc2eca.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjA0NjA0OTYsIm5iZiI6MTc2MDQ2MDE5NiwicGF0aCI6Ii8xMDE5MzE4NjYvNTAxMDU2MjA2LWI0YmQ5NjQ4LTZhZjItNGUwNi1hMzIyLTgzMDNlOWJjMmVjYS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUxMDE0JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MTAxNFQxNjQzMTZaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03NDhjZDVlZWUzYjcyYjkwYmRjZTY3ZDdjNGJhN2QwYWE1OGVmYjIzYjVkODNjNjk0ZGFkZDYyZWE1MTI5MTJhJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.HyS5xA9i8VSEIKuOiZFok0ANqHV6iQCz97bMieZJWBM" alt="Noratika Chung" className="rounded-lg w-full shadow-lg" />
         </div>
         <div className="md:col-span-3">
           <div>
